@@ -1,0 +1,30 @@
+{
+  "name": "real-estate-rent-to-own",
+  "version": "1.0.0",
+  "description": "Aplicación Web3 de alquiler con opción de compra de vivienda",
+  "main": "index.js",
+  "scripts": {
+    "build": "forge build",
+    "test": "forge test",
+    "test:coverage": "forge coverage",
+    "deploy:local": "forge script script/Deploy.s.sol --rpc-url local --broadcast",
+    "deploy:sepolia": "forge script script/Deploy.s.sol --rpc-url sepolia --broadcast --verify",
+    "frontend:install": "cd frontend && npm install",
+    "frontend:dev": "cd frontend && npm run dev",
+    "frontend:build": "cd frontend && npm run build",
+    "frontend:start": "cd frontend && npm start"
+  },
+  "keywords": [
+    "web3",
+    "solidity",
+    "rent-to-own",
+    "real-estate",
+    "defi"
+  ],
+  "author": "Desarrollador Web3",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  }
+}
+
